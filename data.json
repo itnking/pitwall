@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:14:35+00:00",
+ "generated": "2026-11-30T16:54:28+00:00",
  "source": "robot",
  "events": [
   {
@@ -747,7 +747,8 @@
      "t": "2026-11-29T16:00:00Z",
      "race": true
     }
-   ]
+   ],
+   "w": "Antonelli"
   },
   {
    "s": "wec",
@@ -1254,55 +1255,55 @@
        "p": 1,
        "n": "Antonelli",
        "sub": "Mercedes",
-       "pts": 402
+       "pts": 427
       },
       {
        "p": 2,
        "n": "Verstappen",
        "sub": "Red Bull",
-       "pts": 304
+       "pts": 316
       },
       {
        "p": 3,
-       "n": "Hamilton",
-       "sub": "Ferrari",
-       "pts": 267
+       "n": "Russell",
+       "sub": "Mercedes",
+       "pts": 282
       },
       {
        "p": 4,
-       "n": "Russell",
-       "sub": "Mercedes",
-       "pts": 264
+       "n": "Hamilton",
+       "sub": "Ferrari",
+       "pts": 275
       },
       {
        "p": 5,
        "n": "Norris",
        "sub": "McLaren",
-       "pts": 264
+       "pts": 274
       },
       {
        "p": 6,
        "n": "Leclerc",
        "sub": "Ferrari",
-       "pts": 250
+       "pts": 256
       },
       {
        "p": 7,
        "n": "Piastri",
        "sub": "McLaren",
-       "pts": 167
+       "pts": 182
       },
       {
        "p": 8,
        "n": "Hadjar",
        "sub": "Red Bull",
-       "pts": 122
+       "pts": 126
       },
       {
        "p": 9,
        "n": "Lawson",
        "sub": "RB F1 Team",
-       "pts": 89
+       "pts": 91
       },
       {
        "p": 10,
@@ -1330,27 +1331,27 @@
       {
        "p": 1,
        "n": "Mercedes",
-       "pts": 666
+       "pts": 709
       },
       {
        "p": 2,
        "n": "Ferrari",
-       "pts": 517
+       "pts": 531
       },
       {
        "p": 3,
        "n": "Red Bull",
-       "pts": 440
+       "pts": 456
       },
       {
        "p": 4,
        "n": "McLaren",
-       "pts": 431
+       "pts": 456
       },
       {
        "p": 5,
        "n": "RB F1 Team",
-       "pts": 114
+       "pts": 116
       },
       {
        "p": 6,
@@ -1365,7 +1366,7 @@
       {
        "p": 8,
        "n": "Audi",
-       "pts": 28
+       "pts": 29
       },
       {
        "p": 9,
