@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:24:14+00:00",
+ "generated": "2026-12-07T16:59:00+00:00",
  "source": "robot",
  "events": [
   {
@@ -1255,49 +1255,49 @@
        "p": 1,
        "n": "Antonelli",
        "sub": "Mercedes",
-       "pts": 427
+       "pts": 442
       },
       {
        "p": 2,
        "n": "Verstappen",
        "sub": "Red Bull",
-       "pts": 316
+       "pts": 341
       },
       {
        "p": 3,
        "n": "Russell",
        "sub": "Mercedes",
-       "pts": 282
+       "pts": 294
       },
       {
        "p": 4,
-       "n": "Hamilton",
-       "sub": "Ferrari",
-       "pts": 275
+       "n": "Norris",
+       "sub": "McLaren",
+       "pts": 284
       },
       {
        "p": 5,
-       "n": "Norris",
-       "sub": "McLaren",
-       "pts": 274
+       "n": "Hamilton",
+       "sub": "Ferrari",
+       "pts": 283
       },
       {
        "p": 6,
        "n": "Leclerc",
        "sub": "Ferrari",
-       "pts": 256
+       "pts": 262
       },
       {
        "p": 7,
        "n": "Piastri",
        "sub": "McLaren",
-       "pts": 182
+       "pts": 200
       },
       {
        "p": 8,
        "n": "Hadjar",
        "sub": "Red Bull",
-       "pts": 126
+       "pts": 130
       },
       {
        "p": 9,
@@ -1309,7 +1309,7 @@
        "p": 10,
        "n": "Gasly",
        "sub": "Alpine F1 Team",
-       "pts": 52
+       "pts": 54
       },
       {
        "p": 11,
@@ -1331,22 +1331,22 @@
       {
        "p": 1,
        "n": "Mercedes",
-       "pts": 709
+       "pts": 736
       },
       {
        "p": 2,
        "n": "Ferrari",
-       "pts": 531
+       "pts": 545
       },
       {
        "p": 3,
        "n": "Red Bull",
-       "pts": 456
+       "pts": 485
       },
       {
        "p": 4,
        "n": "McLaren",
-       "pts": 456
+       "pts": 484
       },
       {
        "p": 5,
@@ -1356,12 +1356,12 @@
       {
        "p": 6,
        "n": "Alpine F1 Team",
-       "pts": 87
+       "pts": 89
       },
       {
        "p": 7,
        "n": "Haas F1 Team",
-       "pts": 31
+       "pts": 32
       },
       {
        "p": 8,
